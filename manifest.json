@@ -2,7 +2,7 @@
     "name": "AntAI",
     "description": "Get rid of all that stupid AI that's everywhere now.",
     "default_locale": "en",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "manifest_version": 2,
     "icons": {
         "32": "icons/icon_32.webp",
