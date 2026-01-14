@@ -1,0 +1,28 @@
+{
+    "name": "AntAI",
+    "description": "Get rid of all that stupid AI that's everywhere now.",
+    "default_locale": "en",
+    "version": "1.0.0",
+    "manifest_version": 2,
+    "icons": {
+        "32": "icons/icon_32.webp",
+        "64": "icons/icon_64.webp"
+    },
+    "content_scripts": [{
+        "matches": ["*://*.google.com/search?*"],
+        "js": ["google.js"],
+        "run_at": "document_start",
+        "world": "MAIN"
+    }],
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "@antai",
+            "data_collection_permissions": {
+                "required": ["none"]
+            }
+        }
+    },
+    "permissions": [
+        "tabs"
+    ]
+}
